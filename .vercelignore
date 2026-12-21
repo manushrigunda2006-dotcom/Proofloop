@@ -1,0 +1,6 @@
+ps3_mock_kit.zip
+ps3_mock_kit/
+.kilo/
+node_modules/
+server/runtime_store.json
+*.log
